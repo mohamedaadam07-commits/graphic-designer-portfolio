@@ -8,11 +8,11 @@ A responsive portfolio website for **Mohamed Aden**, a graphic designer based in
 
 | Home | About me |
 | --- | --- |
-| ![Home section](dashboard.png) | ![About me section](about-me.png) |
+| ![Home section](dashboard.png.PNG) | ![About me section](about-me.png.PNG) |
 
 | My designs | Contact |
 | --- | --- |
-| ![My designs section](my-designs.png) | ![Contact section](contact-us.png) |
+| ![My designs section](my-designs.png.PNG) | ![Contact section](contuct-us.png.PNG) |
 
 ## Features
 
@@ -51,10 +51,10 @@ A responsive portfolio website for **Mohamed Aden**, a graphic designer based in
 ```
 graphic-designer-portfolio/
 ├── index.html      # the whole site (HTML, CSS, JavaScript)
-├── dashboard.png   # screenshots used in this README
-├── about-me.png
-├── my-designs.png
-├── contact-us.png
+├── dashboard.png.PNG   # screenshots used in this README
+├── about-me.png.PNG
+├── my-designs.png.PNG
+├── contuct-us.png.PNG
 └── README.md
 ```
 
