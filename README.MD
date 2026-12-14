@@ -2,17 +2,17 @@
 
 A responsive portfolio website for **Mohamed Aden**, a graphic designer based in Hargeisa, Somaliland. It showcases logo and branding, posters and certificates, with a filterable gallery and a full-size image viewer.
 
-**Live site:** https://moha-adan.netlify.app
+**[View live site](https://moha-adan.netlify.app)**
 
 ## Screenshots
 
 | Home | About me |
 | --- | --- |
-| ![Home section](dashboard.png.PNG) | ![About me section](about-me.png.PNG) |
+| ![Home section](dashboard.png) | ![About me section](about-me.png) |
 
 | My designs | Contact |
 | --- | --- |
-| ![My designs section](my-designs.png.PNG) | ![Contact section](contuct-us.png.PNG) |
+| ![My designs section](my-designs.png) | ![Contact section](contact-us.png) |
 
 ## Features
 
@@ -38,6 +38,13 @@ A responsive portfolio website for **Mohamed Aden**, a graphic designer based in
 3. **My designs**: gallery of Hayaan Training Center work (billboard banner, certificate, logo)
 4. **Contact**: email and WhatsApp buttons
 
+## What I learned
+
+- How to build a filterable gallery with vanilla JavaScript
+- How to use the native `<dialog>` element for a full-size image viewer
+- How to make a site accessible (ARIA labels, focus styles, reduced motion)
+- How to deploy a static site live on Netlify
+
 ## Run it locally
 
 1. Clone the repository
@@ -50,11 +57,11 @@ A responsive portfolio website for **Mohamed Aden**, a graphic designer based in
 
 ```
 graphic-designer-portfolio/
-├── index.html      # the whole site (HTML, CSS, JavaScript)
-├── dashboard.png.PNG   # screenshots used in this README
-├── about-me.png.PNG
-├── my-designs.png.PNG
-├── contuct-us.png.PNG
+├── index.html        # the whole site (HTML, CSS, JavaScript)
+├── dashboard.png     # screenshots used in this README
+├── about-me.png
+├── my-designs.png
+├── contact-us.png
 └── README.md
 ```
 
