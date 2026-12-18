@@ -1,73 +1,40 @@
-# Graphic Designer Portfolio
+# Hi, I'm Mohamed Aden 👋
 
-A responsive portfolio website for **Mohamed Aden**, a graphic designer based in Hargeisa, Somaliland. It showcases logo and branding, posters and certificates, with a filterable gallery and a full-size image viewer.
+I'm a frontend developer and UI designer based in Hargeisa, Somaliland. I like turning ideas into interfaces that look good, feel simple, and are easy for anyone to use.
 
-**[View live site](https://moha-adan.netlify.app)**
+I'm especially interested in where AI and thoughtful design meet, and I'm currently learning React to build AI-powered interfaces.
 
-## Screenshots
+## Projects
 
-| Home | About me |
-| --- | --- |
-| ![Home section](dashboard.png) | ![About me section](about-me.png) |
+### Macallin: a tutoring app for Somaliland
+Finding a good tutor here often depends on who you know. Macallin is my attempt to change that by giving students and teachers one place to find each other. I'm designing and building the app's interface in Flutter, with a focus on clear, simple screens.
+[View the repo](https://github.com/mohamedaadam07-commits/macallin_app)
 
-| My designs | Contact |
-| --- | --- |
-| ![My designs section](my-designs.png) | ![Contact section](contact-us.png) |
+### Catalyst Agency Website
+A responsive, accessible business website built with plain HTML, CSS and JavaScript. I focused on clean layout, readable typography and a smooth experience on every screen size.
+[Live demo](https://mohamedaadam07-commits.github.io/catalyst-agency-website/) | [Repo](https://github.com/mohamedaadam07-commits/catalyst-agency-website)
 
-## Features
+### Graphic Designer Portfolio
+A responsive portfolio website for my graphic design work, including logos and branding, posters and certificates. It has a filterable gallery so visitors can browse by category, and a full-size image viewer to see each piece up close.
+[View live site](YOUR-LIVE-SITE-LINK) | [Repo](YOUR-REPO-LINK)
 
-- **Responsive layout** that adapts from desktop to mobile (CSS Grid and Flexbox)
-- **Light and dark mode** that follows the visitor's system setting
-- **Filterable gallery** with tabs for All, Logo and branding, Posters and Certificates
-- **Image viewer** that opens each design full size using the native `<dialog>` element
-- **Animated hero section** built only with CSS shapes, with reduced-motion support
-- **Accessible by default**: semantic HTML, ARIA labels, visible focus styles and keyboard-friendly buttons
-- **Single-file project**: HTML, CSS and JavaScript in one `index.html`, with the design images embedded, so it is easy to host anywhere
+## Skills
 
-## Built with
+**Frontend:** HTML, CSS, JavaScript, Flutter, Dart
+**Design:** UI design, responsive layouts, branding, logo and poster design
+**Learning now:** React and AI-powered interfaces
 
-- HTML5
-- CSS3 (custom properties, Grid, Flexbox, media queries)
-- Vanilla JavaScript (no frameworks or libraries)
-- Google Fonts: Bricolage Grotesque and Instrument Sans
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 
-## Sections
+## A bit about me
 
-1. **Hero**: name, role and call-to-action buttons
-2. **About me**: background, skills and availability
-3. **My designs**: gallery of Hayaan Training Center work (billboard banner, certificate, logo)
-4. **Contact**: email and WhatsApp buttons
+I studied IT and worked as a research assistant on a study of AI and academic performance, which shaped how I think about learning tools. I also chaired the University of Hargeisa Reading Club and served as a polling station chairperson for the National Electoral Commission. Both taught me how to work with people and stay organised.
 
-## What I learned
+## Get in touch
 
-- How to build a filterable gallery with vanilla JavaScript
-- How to use the native `<dialog>` element for a full-size image viewer
-- How to make a site accessible (ARIA labels, focus styles, reduced motion)
-- How to deploy a static site live on Netlify
-
-## Run it locally
-
-1. Clone the repository
-   ```bash
-   git clone https://github.com/mohamedaadam07-commits/graphic-designer-portfolio.git
-   ```
-2. Open `index.html` in your browser. No install or build step is needed.
-
-## Project structure
-
-```
-graphic-designer-portfolio/
-├── index.html        # the whole site (HTML, CSS, JavaScript)
-├── dashboard.png     # screenshots used in this README
-├── about-me.png
-├── my-designs.png
-├── contact-us.png
-└── README.md
-```
-
-## About the author
-
-**Mohamed Aden** is a graphic designer and Information Technology graduate from the University of Hargeisa. He designs brand identities, logos, posters, certificates and social media content, mostly in Canva, and is learning frontend development to build his own web projects.
-
-- GitHub: [@mohamedaadam07-commits](https://github.com/mohamedaadam07-commits)
-- Portfolio: https://moha-adan.netlify.app
+I'm open to frontend and UI design opportunities and collaborations.
+📧 mohamedaadam07@gmail.com
